@@ -6,8 +6,6 @@
 
 </div>
 
----
-
 ## 👨‍💻 About
 
 I'm an IT professional with a background in software development, systems administration, and technical support, currently focusing on expanding my knowledge and practical skills in cybersecurity.
