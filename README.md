@@ -4,8 +4,6 @@
 
 ### Cybersecurity · Systems & Infrastructure · Software Development
 
----
-
 *IT Professional | Cybersecurity Enthusiast | Software Development*
 
 </div>
