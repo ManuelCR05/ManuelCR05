@@ -1,81 +1,97 @@
-# Manuel — IT Professional | Cybersecurity, Systems & Software Development
+# Manuel
 
-IT professional with a background in software development, systems administration and technical support. Currently expanding my knowledge in cybersecurity, with a particular interest in system security, infrastructure protection and secure software development.
+**Cybersecurity · Systems & Infrastructure · Software Development**
 
-I enjoy understanding how systems work, solving technical problems and building practical projects to strengthen my skills.
+[LinkedIn](https://www.linkedin.com/in/manuel-contreras-reyes-543142280/) · [GitHub](https://github.com/ManuelCR05)
 
-## Areas of Interest
+## 👨‍💻 About
 
-- **Cybersecurity:** Security fundamentals, system hardening, Windows and Linux security, OSINT and malware analysis.
-- **Systems & Infrastructure:** Windows, Linux, Active Directory, networking and virtualization.
-- **Software Development:** Backend development, REST APIs and full-stack applications.
-- **Application Security:** Authentication, authorization, secure development practices and vulnerability awareness.
+I'm an IT professional with a background in software development, systems administration, and technical support, currently focusing on expanding my knowledge and practical skills in cybersecurity.
 
-## Technologies & Tools
+My experience in both software development and IT infrastructure has given me a broad understanding of how applications, operating systems, networks, and services interact.
 
-**Programming & Development**
-- PHP, JavaScript, TypeScript
-- Laravel, Lumen, React, Next.js, Angular
-- REST APIs, JWT, Supabase
+I'm particularly interested in Linux and Windows security, system hardening, infrastructure security, and secure software development. I enjoy investigating technical configurations, understanding potential weaknesses, and documenting findings in a structured and reproducible way.
+
+I'm currently building my cybersecurity portfolio through practical exercises, system security assessments, and personal projects. My goal is to combine my development and infrastructure background with a security-oriented mindset.
+
+## 🎯 Areas of Focus
+
+| Area | Focus |
+|---|---|
+| 🛡️ System Security | Linux and Windows security, system configuration reviews, hardening, permissions, and security best practices. |
+| 🐧 Linux Administration & Security | Linux environments, users and groups, permissions, services, processes, logs, and system auditing. |
+| 🌐 Network & Infrastructure | Networking fundamentals, TCP/IP, Active Directory, network services, virtualization, and infrastructure administration. |
+| 🔎 Security Auditing | System assessments, configuration analysis, identification of potential weaknesses, evidence collection, and technical reporting. |
+| 💻 Secure Software Development | Backend development, REST APIs, authentication, authorization, JWT, and application security fundamentals. |
+| ⚙️ Scripting & Automation | PowerShell, CMD, and programming fundamentals for administration and repeatable technical tasks. |
+
+## 🧰 Tools & Technologies
 
 **Systems & Infrastructure**
-- Windows, Linux
-- Active Directory
-- PowerShell, CMD
-- VirtualBox
-- Networking fundamentals
 
-**Security & Learning**
-- System hardening
-- Windows and Linux security
-- OSINT fundamentals
-- Malware analysis fundamentals
+Windows · Linux · Active Directory · VirtualBox · PowerShell · CMD · TCP/IP
 
-## Featured Projects
+**Cybersecurity**
 
-### Password Manager — AES Implementation
-*In progress · Educational project*
+System Hardening · Linux Security · Windows Security · OSINT Fundamentals · Security Auditing · Malware Analysis Fundamentals
 
-A password manager project featuring my own educational implementation of the AES algorithm.
+**Software Development**
 
-The project is currently incomplete and is being developed as a way to explore cryptographic concepts and secure application development.
+PHP · JavaScript · TypeScript · Laravel · Lumen · React · Next.js · Angular · Supabase
 
-> This implementation is experimental and is not intended for protecting real passwords or sensitive information.
+**Development & Testing Tools**
 
-## Professional Background
+Git · GitHub · Postman · JWT
 
-- **Full Stack Developer** — TheVipGroup
-- **Web Developer** — University Hospital of San Juan
-- **IT Technician** — Guardamar del Segura Town Council
+My toolkit will continue to evolve as I gain practical experience and publish more technical work. I aim to understand the underlying concepts behind each technology rather than simply collect tools.
 
-My experience includes web application development, REST API integration, backend maintenance, technical support, network administration and systems management.
+## 📚 Education & Training
 
-## Education
+| Education | Institution |
+|---|---|
+| Master of Technology, Cybersecurity & AI | Evolve |
+| Cybersecurity Specialization | IES San Vicente |
+| Web Application Development (DAW) | IES Mare Nostrum |
+| Microcomputer Systems and Networks (SMR) | IES Mare Nostrum |
 
-- Master of Technology, Cybersecurity & AI — Evolve
-- Cybersecurity Specialization — IES San Vicente
-- Web Application Development (DAW) — IES Mare Nostrum
-- Microcomputer Systems and Networks (SMR) — IES Mare Nostrum
+**Academic highlights**
+- Final grade of 9.21 in Web Application Development.
+- Final grade of 8.67 in Microcomputer Systems and Networks.
+- Highest honours in Operating Systems and Network Operating Systems modules.
 
-## Languages
+## 🧭 My Approach
+
+**Understand → Assess → Validate → Document → Improve**
+
+- **Methodical:** Understand the system and define the scope before performing security checks.
+- **Evidence-driven:** Document observations and distinguish verified findings from assumptions.
+- **Security-minded:** Consider security throughout system administration and software development.
+- **Continuous learning:** Build practical skills through experimentation, research, and technical documentation.
+- **Responsible:** Perform security assessments only on systems I own or have explicit permission to test.
+
+## 💼 Professional Background
+
+**Full Stack Developer — TheVipGroup**
+
+Worked on web application development, project architecture, maintenance, refactoring, and technical coordination.
+
+**Web Developer — University Hospital of San Juan**
+
+Developed and maintained REST APIs, worked on backend refactoring, and integrated frontend and backend authentication workflows.
+
+**IT Technician — Guardamar del Segura Town Council**
+
+Provided technical support and worked with computer systems, network infrastructure, Active Directory, and hardware.
+
+## 🌍 Languages
 
 - Spanish — Native
 - English — C1
 
-## Current Goal
+## 🤝 Connect
 
-Building practical cybersecurity and infrastructure projects while strengthening my skills in secure software development and IT operations.
-<!--
-**ManuelCR05/ManuelCR05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in connecting with IT professionals and cybersecurity enthusiasts, sharing technical knowledge, and learning from practical experiences.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/manuel-contreras-reyes-543142280/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Learn continuously · Build deliberately · Document everything**
