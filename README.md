@@ -1,6 +1,6 @@
  <div align="center">
 
-# Manuel Contreras
+# Manuel Contreras Reyes
 
 ### Cybersecurity · Systems & Infrastructure · Software Development
 
@@ -57,7 +57,7 @@ I'm currently building my cybersecurity portfolio through practical exercises, s
 
 ## 🧭 My Approach
 
-`### Understand → Assess → Validate → Document → Improve`
+`Understand → Assess → Validate → Document → Improve`
 
 - **Methodical:** Understand the system and define the scope before performing security checks.
 - **Evidence-driven:** Document observations and distinguish verified findings from assumptions.
