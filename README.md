@@ -1,8 +1,8 @@
- <div align="center">
+<div align="center">
 
 # Manuel Contreras Reyes
 
-`Cybersecurity · Systems & Infrastructure · Software Development`
+### Cybersecurity · Systems & Infrastructure · Software Development
 
 </div>
 
