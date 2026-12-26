@@ -104,7 +104,15 @@ Provided technical support and worked with computer systems, network infrastruct
 
 I'm interested in connecting with IT professionals and cybersecurity enthusiasts, sharing technical knowledge, and learning from practical experiences.
 
-<a href="https://www.linkedin.com/in/manuel-contreras-reyes-543142280/">LinkedIn</a>
+<div align="center">
+
+<a href="https://www.linkedin.com/in/manuel-contreras-reyes-543142280/">
+
+<img src="https://camo.githubusercontent.com/ae4218bb299132b787295a194e4ebca364fb728a08c340a7ed1931c7413cd92b/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d436f6e6e6563742d3041363643323f7374796c653d666c61742d737175617265266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465">
+ 
+</a>
+
+<div>
 
 <div align="center">
 
