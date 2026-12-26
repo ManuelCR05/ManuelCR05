@@ -2,7 +2,7 @@
 
 # Manuel Contreras Reyes
 
-### Cybersecurity · Systems & Infrastructure · Software Development
+`Cybersecurity · Systems & Infrastructure · Software Development`
 
 </div>
 
