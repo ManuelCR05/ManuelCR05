@@ -4,8 +4,6 @@
 
 ### Cybersecurity · Systems & Infrastructure · Software Development
 
-<a href="https://www.linkedin.com/in/manuel-contreras-reyes-543142280/">LinkedIn</a>
-
 ---
 
 *IT Professional | Cybersecurity Enthusiast | Software Development*
@@ -41,8 +39,6 @@ I'm currently building my cybersecurity portfolio through practical exercises, s
 
 ## 🧰 Tools & Technologies
 
-<div align="center">
-
 ### Systems & Infrastructure
 
 `Windows` `Linux` `Active Directory` `VirtualBox` `PowerShell` `CMD` `TCP/IP`
@@ -59,36 +55,11 @@ I'm currently building my cybersecurity portfolio through practical exercises, s
 
 `Git` `GitHub` `Postman` `JWT`
 
-</div>
-
-*My toolkit will continue to evolve as I gain practical experience and publish more technical work. I aim to understand the underlying concepts behind each technology rather than simply collect tools.*
-
----
-
-## 📚 Education & Training
-
-| Education | Institution |
-|:---|:---|
-| Master of Technology, Cybersecurity & AI | Evolve |
-| Cybersecurity Specialization | IES San Vicente |
-| Web Application Development (DAW) | IES Mare Nostrum |
-| Microcomputer Systems and Networks (SMR) | IES Mare Nostrum |
-
-**Academic Highlights**
-
-- Final grade of **9.21** in Web Application Development.
-- Final grade of **8.67** in Microcomputer Systems and Networks.
-- Highest honours in Operating Systems and Network Operating Systems modules.
-
 ---
 
 ## 🧭 My Approach
 
-<div align="center">
-
-### Understand → Assess → Validate → Document → Improve
-
-</div>
+`### Understand → Assess → Validate → Document → Improve`
 
 - **Methodical:** Understand the system and define the scope before performing security checks.
 - **Evidence-driven:** Document observations and distinguish verified findings from assumptions.
@@ -114,20 +85,30 @@ Provided technical support and worked with computer systems, network infrastruct
 
 ---
 
-## 🌍 Languages
+## 📚 Education & Training
 
-- Spanish — Native
-- English — C1
+| Education | Institution |
+|:---|:---|
+| Master of Technology, Cybersecurity & AI | Evolve |
+| Cybersecurity Specialization | IES San Vicente |
+| Web Application Development (DAW) | IES Mare Nostrum |
+| Microcomputer Systems and Networks (SMR) | IES Mare Nostrum |
+
+**Academic Highlights**
+
+- Final grade of **9.21** in Web Application Development.
+- Final grade of **8.67** in Microcomputer Systems and Networks.
+- Highest honours in Operating Systems and Network Operating Systems modules.
 
 ---
-
-<div align="center">
 
 ## 🤝 Connect
 
 I'm interested in connecting with IT professionals and cybersecurity enthusiasts, sharing technical knowledge, and learning from practical experiences.
 
 <a href="https://www.linkedin.com/in/manuel-contreras-reyes-543142280/">LinkedIn</a>
+
+<div align="center">
 
 ---
 
