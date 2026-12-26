@@ -2,7 +2,7 @@
 
 **Cybersecurity · Systems & Infrastructure · Software Development**
 
-[LinkedIn](https://www.linkedin.com/in/manuel-contreras-reyes-543142280/) · [GitHub](https://github.com/ManuelCR05)
+[LinkedIn](https://www.linkedin.com/in/manuel-contreras-reyes-543142280/)
 
 ## 👨‍💻 About
 
