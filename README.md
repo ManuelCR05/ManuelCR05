@@ -118,6 +118,10 @@ I'm interested in connecting with IT professionals and cybersecurity enthusiasts
 
 ---
 
-**Learn continuously · Build deliberately · Document everything**
+<sub>
+
+ **Learn continuously · Build deliberately · Document everything**
+
+ </sub>
 
 </div>
